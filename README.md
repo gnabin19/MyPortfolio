@@ -16,7 +16,7 @@ The booking form opens a mailto draft. The visitor must send it through their em
 
 ## 3D
 
-The cinematic hero uses floating perspective panels and a pointer spotlight. A draggable 3D CSS photo carousel, stacked albums, sticky scroll editorial, reveal transitions, hover effects and a flipping casting card add motion. A pause control and reduced-motion support are included. It is not a reconstructed 3D body. For an accurate likeness, capture a dedicated scan in Polycam Photogrammetry: https://learn.poly.cam/hc/en-us/articles/28271869062420-How-to-Capture-a-Person . Use complete overlapping coverage around a still subject under even light. A future GLB asset can be integrated as an optional viewer. Existing varied-pose portfolio pictures are unsuitable for an accurate full-body reconstruction.
+The cinematic hero uses floating perspective panels and a pointer spotlight. A draggable 3D CSS photo carousel, stacked albums, reveal transitions, hover effects and a flipping casting card add motion. A pause control and reduced-motion support are included. It is not a reconstructed 3D body. For an accurate likeness, capture a dedicated scan in Polycam Photogrammetry: https://learn.poly.cam/hc/en-us/articles/28271869062420-How-to-Capture-a-Person . Use complete overlapping coverage around a still subject under even light. A future GLB asset can be integrated as an optional viewer. Existing varied-pose portfolio pictures are unsuitable for an accurate full-body reconstruction.
 
 ## Domain
 
@@ -24,4 +24,6 @@ The hosting manifest records the Sites project. nabingupta.com.np has not been c
 
 ## Page order
 
-Hero → profile → measurements and studio studies → spatial gallery → albums → editorial story → work archive → casting card → contact → footer. Header navigation follows the same document order.
+Hero → profile → measurements and studio studies → spatial gallery → albums → work archive → casting card → contact → footer. Header navigation follows the same document order.
+
+Section links align the section beginning with the viewport; the header is not fixed, so no header offset is applied. Album navigation waits for the selected photo set to render before scrolling.
