@@ -12,11 +12,11 @@ All 57 provided portfolio photos are optimized as WebP in `public/photos/`, with
 
 Booking contacts come from the supplied React draft: gnabin979@gmail.com, +44 7344 847656, @i_am_nabin. Confirm these before public launch. The separate account-setup email is not displayed. Age follows the user's stated date of birth (27 February 2005). Height is interpreted as 5 feet 8 inches, consistent with the supplied draft's 173 cm; confirm because '5.8 ft' can also mean decimal feet. UK shoe sizing follows the supplied draft.
 
-The booking form opens a mailto draft. The visitor must send it through their email app. No server delivery or database is configured. Casting card uses browser Print / Save as PDF.
+The booking form opens a mailto draft. The visitor must send it through their email app. No server delivery or database is configured. The Get casting card button opens a dedicated page with a high-resolution JPG and browser Print / Save as PDF. All card photos use complete framing. Download albums are prebuilt JPEG ZIP files; regenerate with `PYTHONPATH=/private/tmp/nabin-python python3 scripts/create-downloads.py` on this Mac.
 
 ## 3D
 
-The hero uses CSS perspective and pointer-driven photo rotation, with a pause control and reduced-motion support. It is not a reconstructed 3D body. For an accurate likeness, capture a dedicated scan in Polycam Photogrammetry: https://learn.poly.cam/hc/en-us/articles/28271869062420-How-to-Capture-a-Person . Use complete overlapping coverage around a still subject under even light. A future GLB asset can be integrated as an optional viewer. Existing varied-pose portfolio pictures are unsuitable for an accurate full-body reconstruction.
+The cinematic hero uses floating perspective panels and a pointer spotlight. A draggable 3D CSS photo carousel, stacked albums, sticky scroll editorial, reveal transitions, hover effects and a flipping casting card add motion. A pause control and reduced-motion support are included. It is not a reconstructed 3D body. For an accurate likeness, capture a dedicated scan in Polycam Photogrammetry: https://learn.poly.cam/hc/en-us/articles/28271869062420-How-to-Capture-a-Person . Use complete overlapping coverage around a still subject under even light. A future GLB asset can be integrated as an optional viewer. Existing varied-pose portfolio pictures are unsuitable for an accurate full-body reconstruction.
 
 ## Domain
 
