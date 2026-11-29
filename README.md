@@ -21,3 +21,7 @@ The cinematic hero uses floating perspective panels and a pointer spotlight. A d
 ## Domain
 
 The hosting manifest records the Sites project. nabingupta.com.np has not been connected; wait for registrar verification and configure DNS with the chosen host's records. The exported site is portable to Vercel, Netlify, or Cloudflare Pages.
+
+## Page order
+
+Hero → profile → measurements and studio studies → spatial gallery → albums → editorial story → work archive → casting card → contact → footer. Header navigation follows the same document order.
