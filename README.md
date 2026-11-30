@@ -12,7 +12,7 @@ All 57 provided portfolio photos are optimized as WebP in `public/photos/`, with
 
 Booking contacts come from the supplied React draft: gnabin979@gmail.com, +44 7344 847656, @i_am_nabin. Confirm these before public launch. The separate account-setup email is not displayed. Age follows the user's stated date of birth (27 February 2005). Height is interpreted as 5 feet 8 inches, consistent with the supplied draft's 173 cm; confirm because '5.8 ft' can also mean decimal feet. UK shoe sizing follows the supplied draft.
 
-The booking form opens a mailto draft. The visitor must send it through their email app. No server delivery or database is configured. The Get casting card button opens a dedicated page with a high-resolution JPG and browser Print / Save as PDF. All card photos use complete framing. Download albums are prebuilt JPEG ZIP files; regenerate with `PYTHONPATH=/private/tmp/nabin-python python3 scripts/create-downloads.py` on this Mac.
+The booking form opens a mailto draft. The visitor must send it through their email app. No server delivery or database is configured. The Get casting card button opens a dedicated page with a high-resolution JPG and browser Print / Save as PDF. All card photos use complete framing. Download albums are prebuilt JPEG ZIP files; regenerate with `python3 -m pip install Pillow` followed by `python3 scripts/create-downloads.py`. Set `NG_FONT_PATH` to a TrueType font path if your system font is not detected.
 
 ## 3D
 
@@ -24,6 +24,6 @@ The hosting manifest records the Sites project. nabingupta.com.np has not been c
 
 ## Page order
 
-Hero → profile → measurements and studio studies → spatial gallery → albums → work archive → casting card → contact → footer. Header navigation follows the same document order.
+Hero → spatial gallery → measurements and studio studies → albums → work archive → combined bio and casting card → contact → footer. Header navigation follows the same document order.
 
 Section links align the section beginning with the viewport; the header is not fixed, so no header offset is applied. Album navigation waits for the selected photo set to render before scrolling.

@@ -4,3 +4,14 @@ out/
 *.tsbuildinfo
 .env*
 .DS_Store
+
+# Local tools, caches and test output
+.sites-runtime/
+.sites-checkout*/
+coverage/
+playwright-report/
+test-results/
+*.log
+*.pem
+*.key
+Thumbs.db

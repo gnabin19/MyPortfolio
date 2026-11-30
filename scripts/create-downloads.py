@@ -11,7 +11,9 @@ for category in ['complete-portfolio','Tailoring','Studio','Occasionwear','Beyon
    if category=='complete-portfolio' or p['category']==category:
     im=Image.open(root/f"public/photos/{p['id']}.webp").convert('RGB');im.thumbnail((1000,1250));buf=io.BytesIO();im.save(buf,'JPEG',quality=78,optimize=True,progressive=True)
     z.writestr(f"NG-{p['category']}-{p['id']}.jpg",buf.getvalue())
-font='/System/Library/Fonts/Helvetica.ttc'
+import os
+font=os.environ.get('NG_FONT_PATH') or next((p for p in ['/System/Library/Fonts/Helvetica.ttc','/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf','C:/Windows/Fonts/arial.ttf'] if Path(p).exists()),None)
+if not font:raise SystemExit('Set NG_FONT_PATH to a TrueType font file.')
 def f(size):return ImageFont.truetype(font,size)
 card=Image.new('RGB',(2400,1600),'#edf0e5');d=ImageDraw.Draw(card)
 def photo(id,box):
