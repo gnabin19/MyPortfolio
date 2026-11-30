@@ -24,8 +24,8 @@ The hosting manifest records the Sites project. nabingupta.com.np has not been c
 
 ## Page order
 
-Hero → interactive shoot brief starter → spatial gallery → albums → work archive → measurements and studio studies → combined bio and casting card → contact → footer. Header navigation follows the same document order.
+Hero → interactive colour / monochrome portrait study → spatial gallery → albums → work archive → measurements and studio studies → combined bio and casting card → contact → footer. Header navigation follows the same document order.
 
 Section links align the section beginning with the viewport; the header is not fixed, so no header offset is applied. Album navigation waits for the selected photo set to render before scrolling.
 
-The shoot brief starter carries project type and creative direction into the enquiry form. It sends nothing until the visitor opens and sends their email draft.
+The portrait study offers a keyboard-accessible colour / monochrome reveal using one supplied studio photograph. It does not add a second enquiry form.

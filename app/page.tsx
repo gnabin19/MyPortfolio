@@ -20,7 +20,7 @@ export default function Home(){
  <a className="skip" href="#work">Skip to portfolio</a>
  <header><a className="wordmark" href="#">NG<span>MODEL · UK</span></a><nav className={menu?'open':''} aria-label="Main navigation">{[['Albums','#albums'],['Work','#work'],['Measurements','#details'],['About & casting','#casting-card']].map(([s,h])=><a key={s} href={h} onClick={()=>setMenu(false)}>{s}</a>)}<a className="navbook" href="#contact" onClick={()=>setMenu(false)}>Get in touch <span className="dot"/></a></nav><button className="menubtn" aria-label="Toggle navigation" aria-expanded={menu} onClick={()=>setMenu(!menu)}>{menu?<X/>:<Menu/>}</button></header>
  <CinematicHero motion={motion} toggle={()=>setMotion(!motion)}/>
- <ModelFocus onStart={(type,direction)=>{setProjectType(type);setBriefText(previous=>{const starter=`Project: ${type}\nCreative direction: ${direction}\n\n`;return previous?starter+previous:starter});navigateTo('contact');history.replaceState(null,'','#contact')}}/>
+ <ModelFocus/>
  <SpatialGallery motion={motion}/>
  <Albums open={category=>{setFilter(category);setExpanded(true);setAlbumJump(true)}}/>
  <div className="ticker" aria-hidden="true"><span>FASHION & EDITORIAL</span><i>✳</i><span>CHARACTER IN MOTION</span><i>✳</i><span>TAILORED TO THE MOMENT</span><i>✳</i><span>FASHION & EDITORIAL</span></div>
