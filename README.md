@@ -1,3 +1,4 @@
+# MyPortfolio
 <div align="center">
 
 # NG · Nabin Gupta
@@ -81,3 +82,5 @@ The 3D exhibition uses photographic panels in CSS perspective. The portrait reve
 Source photographs and identity documents outside this project are excluded. Environment files, dependencies, build output, local caches and private key files are ignored by Git.
 
 All photographs and personal branding remain the property of their respective owners. No license to reuse the photography is granted by this repository.
+
+The casting card uses a magazine-inspired cover and six-photo contact sheet; the downloaded JPG and printable page share the same generated spread.
