@@ -24,6 +24,6 @@ The hosting manifest records the Sites project. nabingupta.com.np has not been c
 
 ## Page order
 
-Hero → albums → work archive → spatial gallery → measurements and studio studies → combined bio and casting card → contact → footer. Header navigation follows the same document order.
+Hero → creative range → spatial gallery → albums → work archive → measurements and studio studies → combined bio and casting card → contact → footer. Header navigation follows the same document order.
 
 Section links align the section beginning with the viewport; the header is not fixed, so no header offset is applied. Album navigation waits for the selected photo set to render before scrolling.
