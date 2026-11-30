@@ -9,7 +9,7 @@ An editorial model portfolio built around photography, movement and character.
 
 **Next.js 16 · React 19 · TypeScript**
 
-[View portfolio](https://nabin-gupta-portfolio.leafy-drake-0970.chatgpt.site) · [Explore the source](app/page.tsx)
+[View portfolio](https://my-portfolio-red-446d.vercel.app/) · [Explore the source](app/page.tsx)
 
 <img src="public/photos/42.webp" alt="Nabin Gupta — studio portrait" width="280" />
 
