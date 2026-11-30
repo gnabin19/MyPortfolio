@@ -40,5 +40,5 @@ d.line((1190,1580,2910,1580),fill='#89917c',width=2)
 for x,label,value in [(1190,'HEIGHT','173 CM'),(1490,'CHEST','36 IN'),(1790,'WAIST','31 IN'),(2090,'HIPS','35 IN'),(2390,'SHOE','UK 7.5'),(2690,'CLOTHING','M / L')]:
  d.text((x,1620),label,font=f(18),fill='#59634f');d.text((x,1660),value,font=f(35),fill='#111912')
 d.text((1190,1750),'BLACK HAIR / DARK BROWN EYES / BASED IN LEEDS',font=f(22),fill='#59634f');d.line((1190,1810,2910,1810),fill='#89917c',width=2)
-d.text((1190,1850),'gnabin979@gmail.com   /   +44 7344 847656',font=f(29),fill='#111912');d.text((1190,1910),'instagram.com/i_am_nabin',font=f(25),fill='#59634f')
+d.text((1190,1850),'gnabin979@gmail.com   /   +44 7344 847656',font=f(29),fill='#111912');d.text((1190,1910),'instagram.com/i__am_nabin',font=f(25),fill='#59634f')
 card.save(root/'public/downloads/NG-casting-card.jpg',quality=88,optimize=True,progressive=True)
