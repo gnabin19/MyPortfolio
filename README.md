@@ -1,31 +1,83 @@
-# Nabin Gupta — model portfolio
+<div align="center">
 
-Next.js 16, React 19, TypeScript. Static export, no database or paid API required.
+# NG · Nabin Gupta
 
-## Development
+### Presence, in every frame.
 
-Run `npm ci` then `npm run dev`. Production: `npm run build`; deploy `out/` to any static host. Run `npm run typecheck` for type validation.
+An editorial model portfolio built around photography, movement and character.
 
-## Content
+**Next.js 16 · React 19 · TypeScript**
 
-All 57 provided portfolio photos are optimized as WebP in `public/photos/`, with categories in `app/photos.json`. Original photos and identity documents are outside this project and are not deployed. No account password is stored in the source.
+[View portfolio](https://nabin-gupta-portfolio.leafy-drake-0970.chatgpt.site) · [Explore the source](app/page.tsx)
 
-Booking contacts come from the supplied React draft: gnabin979@gmail.com, +44 7344 847656, @i_am_nabin. Confirm these before public launch. The separate account-setup email is not displayed. Age follows the user's stated date of birth (27 February 2005). Height is interpreted as 5 feet 8 inches, consistent with the supplied draft's 173 cm; confirm because '5.8 ft' can also mean decimal feet. UK shoe sizing follows the supplied draft.
+<img src="public/photos/42.webp" alt="Nabin Gupta — studio portrait" width="280" />
 
-The booking form opens a mailto draft. The visitor must send it through their email app. No server delivery or database is configured. The Get casting card button opens a dedicated page with a high-resolution JPG and browser Print / Save as PDF. All card photos use complete framing. Download albums are prebuilt JPEG ZIP files; regenerate with `python3 -m pip install Pillow` followed by `python3 scripts/create-downloads.py`. Set `NG_FONT_PATH` to a TrueType font path if your system font is not detected.
+</div>
 
-## 3D
+## The experience
 
-The cinematic hero uses floating perspective panels and a pointer spotlight. A draggable 3D CSS photo carousel, stacked albums, reveal transitions, hover effects and a flipping casting card add motion. A pause control and reduced-motion support are included. It is not a reconstructed 3D body. For an accurate likeness, capture a dedicated scan in Polycam Photogrammetry: https://learn.poly.cam/hc/en-us/articles/28271869062420-How-to-Capture-a-Person . Use complete overlapping coverage around a still subject under even light. A future GLB asset can be integrated as an optional viewer. Existing varied-pose portfolio pictures are unsuitable for an accurate full-body reconstruction.
+- Cinematic hero with floating portrait panels and pointer lighting.
+- Stacked photo albums and a filterable archive of 57 photographs.
+- Rotating 3D photo exhibition with pointer and touch controls.
+- Interactive colour-to-monochrome portrait reveal.
+- Model measurements with unit switching and studio views.
+- Two-sided casting card, JPG download and print-ready page.
+- Optimized photo downloads, responsive layouts and reduced-motion support.
 
-## Domain
+## Run locally
 
-The hosting manifest records the Sites project. nabingupta.com.np has not been connected; wait for registrar verification and configure DNS with the chosen host's records. The exported site is portable to Vercel, Netlify, or Cloudflare Pages.
+Requires Node.js 22 or newer and npm.
 
-## Page order
+```sh
+npm ci
+npm run dev
+```
 
-Hero → albums → spatial gallery → measurements and studio studies → colour / monochrome portrait study → work archive → combined bio and casting card → contact → footer. Header navigation follows the same document order.
+Open [localhost:3000](http://localhost:3000).
 
-Section links align the section beginning with the viewport; the header is not fixed, so no header offset is applied. Album navigation waits for the selected photo set to render before scrolling.
+```sh
+npm run typecheck  # TypeScript validation
+npm run build      # Production static export in out/
+```
 
-The portrait study offers a keyboard-accessible colour / monochrome reveal using one supplied studio photograph. It does not add a second enquiry form.
+## Project map
+
+| Path | Purpose |
+| --- | --- |
+| `app/page.tsx` | Main page, navigation, photo archive and enquiry form |
+| `app/experience.tsx` | Hero, carousel, albums, portrait reveal and casting card |
+| `app/globals.css` | Visual design, motion and responsive layouts |
+| `app/photos.json` | Photo categories and metadata |
+| `public/photos/` | Optimized WebP photographs |
+| `public/downloads/` | Ready-to-download albums and casting card |
+| `public/casting-card.html` | Dedicated casting card download and print page |
+| `scripts/create-downloads.py` | Regenerates photo archives and casting card |
+
+## Customize
+
+Edit the biography, measurements and booking details in `app/page.tsx` and `app/experience.tsx`. Update photo categories in `app/photos.json`; the numbered files in `public/photos/` correspond to those IDs.
+
+To rebuild download assets:
+
+```sh
+python3 -m pip install Pillow
+python3 scripts/create-downloads.py
+```
+
+If no supported system font is found, set `NG_FONT_PATH` to a TrueType font file.
+
+## Deployment
+
+The project exports static files to `out/`. Deploy that directory to a static host such as Vercel, Netlify or Cloudflare Pages. The `.openai/hosting.json` manifest also retains the existing Sites deployment configuration. Update `metadataBase` in `app/layout.tsx` when changing the production domain.
+
+The linked Sites deployment may require owner access. The custom domain `nabingupta.com.np` is not yet connected.
+
+## Booking and media
+
+The enquiry form prepares an email draft through the visitor’s email application. It does not store submissions or send mail from a server. The visitor sends the prepared draft themselves.
+
+The 3D exhibition uses photographic panels in CSS perspective. The portrait reveal applies a monochrome treatment to the same photograph.
+
+Source photographs and identity documents outside this project are excluded. Environment files, dependencies, build output, local caches and private key files are ignored by Git.
+
+All photographs and personal branding remain the property of their respective owners. No license to reuse the photography is granted by this repository.
